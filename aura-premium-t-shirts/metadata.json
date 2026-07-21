@@ -1,6 +1,0 @@
-{
-  "name": "AURA Premium T-Shirts",
-  "description": "A high-end, luxury t-shirt eCommerce store featuring real-time interactive color customization, advanced search, filtering, local cart, and a secure checkout flow.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
